@@ -1,0 +1,29 @@
+let day = 1;
+
+switch(day){
+    case 1:
+        console.log("Monday");
+        break;
+    case 2:
+        console.log("Tuesday");
+        let a = 10;
+        let b = 30;
+        console.log(a + b);
+    case 3:
+        console.log("Wednesday");
+        break;
+    case 4:
+        console.log("Thrusday");
+        break;
+    case 5:
+        console.log("Friday");
+        break;
+    case 6:
+        console.log("Saturday");
+        break;
+    case 7:
+            console.log("Sunday");
+            break;
+    default:
+        console.log("No idea whcih day it is");
+}
